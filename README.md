@@ -96,7 +96,7 @@ bot.cli()                          # terminal chat
 bot.serve()                        # web chat + POST /chat on http://127.0.0.1:8765
 ```
 
-> **Honest note on models:** providers retire and rename models often, so default model ids are conveniences, not guarantees — override any time with `provider:model`. The automated test suite uses a mocked provider (no keys in CI), so **no provider model is claimed as live-tested yet**. If a default stops working, pick a current model id from the provider and pass it explicitly; `botember doctor` shows what you're configured with.
+> **Honest note on models:** providers retire and rename models often, so default model ids are conveniences, not guarantees — override any time with `provider:model`. The automated test suite uses a mocked provider (no keys in CI). Live-tested on 20 Dec 2026: `openrouter/free` on Google Colab — the bot called the `get_order_status` tool correctly for two orders, cost $0. Other providers' defaults are not live-tested yet. If a default stops working, pick a current model id from the provider and pass it explicitly; `botember doctor` shows what you're configured with.
 
 ## Tools
 

@@ -1,0 +1,6 @@
+include README.md LICENSE CHANGELOG.md CONTRIBUTING.md pyproject.toml
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude *.py[cod]
+prune build
+prune dist

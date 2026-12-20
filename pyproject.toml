@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botember"
+version = "0.1.0"
+description = "Spark your first AI bot: turn Python functions into AI tools, free-model-first, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rishabh" }]
+keywords = ["ai", "chatbot", "agent", "tools", "llm", "openrouter", "groq", "gemini", "ollama"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build", "twine"]
+
+[project.scripts]
+botember = "botember.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rishabh55122/botember"
+Repository = "https://github.com/Rishabh55122/botember"
+Issues = "https://github.com/Rishabh55122/botember/issues"
+Changelog = "https://github.com/Rishabh55122/botember/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
